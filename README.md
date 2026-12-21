@@ -49,7 +49,7 @@ New projects use their GitHub descriptions and a generic icon. Add an optional e
 
 ## Institution marks
 
-The Google Scholar, GitHub, X and Zhihu icons in `public/marks/` come from [Simple Icons v11](https://github.com/simple-icons/simple-icons/tree/11.15.0/icons).
+The Google Scholar, GitHub and X icons in `public/marks/` come from [Simple Icons v11](https://github.com/simple-icons/simple-icons/tree/11.15.0/icons).
 
 The homepage uses local assets in `public/marks/`. CSS masks in `src/components/Background.astro` apply the theme color and show the initial M of the Momenta wordmark.
 
@@ -94,4 +94,6 @@ This redesign has only been prepared locally; no push or deployment has been per
 
 脚本会检查个人资料、指标、分页和论文条目，完整读取后才替换 `src/data/scholar.json`。如果 Scholar 限流、要求验证或返回不完整的页面，自动构建使用最近的有效快照，保留页面上的更新日期。GitHub Actions 用缓存保留上一次同步结果，缓存失效时使用仓库内的快照。
 
-`src/data/publications.json` 保留人工核对的论文标题、作者、正式会议年份、缩写和直链。新论文不需要手工添加。页面按标题合并重复记录，单篇引用数取最高的一条，避免重复相加。总引用数取自个人资料。运行 `node --test scripts/*.test.mjs` 可检查同步逻辑。
+`src/data/publications.json` 保留人工核对的论文标题、作者、正式会议年份、缩写和直链。Research 在标题下显示 `summary.en` 和 `summary.zh` 中的一句话简介。新论文会自动列出，补写简介前只展示标题、发表信息和引用数据。同步不会覆盖人工撰写的简介。
+
+页面按标题合并重复记录，单篇引用数取最高的一条，避免重复相加。总引用数取自个人资料。运行 `node --test scripts/*.test.mjs` 可检查同步逻辑。

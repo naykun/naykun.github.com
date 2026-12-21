@@ -18,9 +18,9 @@ const years = [...new Set(papers.map(p => p.year))];
   {years.map(year=><div id={'y'+year} class="year">
     {papers.filter(p=>p.year===year).map((p,i)=><article class="row">
       <time class:list={{repeated:i>0}}>{year ?? '—'}</time>
-      <div lang="en">
-        <h3><a href={p.url}>{p.title}</a></h3>
-        <p class="authors">{p.authors.split(', ').map((author,j)=><>{j>0&&', '}{author==='K Yan'?<strong>{scholar.name}</strong>:author}</>)}</p>
+      <div>
+        <h3 lang="en"><a href={p.url}>{p.title}</a></h3>
+        {p.summary && <p class="paper-summary"><T {...p.summary}/></p>}
       </div>
       <span class="venue">
         {p.venue}
@@ -32,6 +32,8 @@ const years = [...new Set(papers.map(p => p.year))];
   </div>)}
 </section>
 <style>
+  .paper-summary {margin-top:7px;color:var(--muted);font-size:.94rem;line-height:1.6;text-wrap:pretty}
+  :global(html[lang=zh-CN]) .paper-summary {line-height:1.8}
   .year .row {grid-template-columns:70px minmax(0,1fr) 132px}
   .year .venue {overflow-wrap:anywhere}
   .cited-by {display:block;color:var(--muted);margin-top:5px;font:.81rem/1.5 var(--sans);font-variant-numeric:tabular-nums}

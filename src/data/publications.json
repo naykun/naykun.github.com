@@ -1,17 +1,36 @@
 [
   {
     "year": 2026,
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "authors": "Z Zhang, Y Zhang, S Yin, K Yan, X Xu, D Liu, B Zheng, C Wu",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2612.15631",
+    "summary": {
+      "en": "A single program specifies the text and graphics in a scene, how they move, and what the viewer hears.",
+      "zh": "一份可执行的代码同时描述画面中的文字与图形、它们如何运动，以及观众听到的声音。"
+    }
+  },
+  {
+    "year": 2026,
     "title": "Qwen3.5-Omni Technical Report",
     "authors": "Q Team",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2604.15804"
+    "url": "https://arxiv.org/abs/2604.15804",
+    "summary": {
+      "en": "The model can follow over ten hours of audio in one context and answer questions in speech.",
+      "zh": "模型能在同一个上下文中理解超过十小时的音频，并用语音回答问题。"
+    }
   },
   {
     "year": 2026,
     "title": "Qwen-robotmanip technical report: Alignment unlocks scale for robotic manipulation foundation models",
     "authors": "H Yuan, Z Liang, A Chen, Y Wang, H Li, P Lin, Y Huang, Z Lei, T Zhang, …",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2606.17846"
+    "url": "https://arxiv.org/abs/2606.17846",
+    "summary": {
+      "en": "The model learns to manipulate objects by aligning demonstrations from people and robots across different platforms.",
+      "zh": "模型将人手操作示范与多种机器人的动作轨迹对齐，学习如何操控物体。"
+    }
   },
   {
     "year": 2026,
@@ -19,91 +38,143 @@
     "authors": "B Zhao, C Wu, D Li, H Meng, J Li, J Zhang, J Zhou, J Lin, K Gao, K Cao, …",
     "venue": "arXiv",
     "url": "https://arxiv.org/abs/2605.10730",
-    "featured": true
+    "featured": true,
+    "summary": {
+      "en": "One model generates and edits images from detailed instructions, including posters and slides with multilingual text.",
+      "zh": "同一个模型既能按详细指令生成图像，也能编辑含有多语种文字的海报和幻灯片。"
+    }
   },
   {
     "year": 2026,
     "title": "Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition",
     "authors": "S Yin, Z Zhang, Z Tang, K Gao, X Xu, K Yan, J Li, Y Chen, Y Chen, …",
     "venue": "CVPR",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:O3NaXMp0MMsC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:O3NaXMp0MMsC",
+    "summary": {
+      "en": "The model separates a flat image into transparent layers so that moving one object leaves the others intact.",
+      "zh": "模型将一张平面图像拆成带透明度的图层，移动一个物体时，其他内容保持不变。"
+    }
   },
   {
     "year": 2026,
     "title": "Dynamic Sparsity in Large-Scale Video DiT Training",
     "authors": "X Tan, Y Chen, Y Jiang, X Chen, K Yan, N Duan, Y Zhu, D Jiang, H Xu",
     "venue": "ASPLOS",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:maZDTaKrznsC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:maZDTaKrznsC",
+    "summary": {
+      "en": "A low-rank approximation identifies which parts of a video need to attend to one another, reducing the cost of training.",
+      "zh": "训练时，模型用低秩近似预测视频中哪些区域需要彼此关注，减少注意力计算量。"
+    }
   },
   {
     "year": 2026,
     "title": "Qwen-image-bench: From generation to creation in text-to-image evaluation",
     "authors": "N Li, G Hu, W Qiao, Y Ba, Q Hong, S Shen, J Wang, F Zhou, J Kang, …",
     "venue": "EMNLP",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:vV6vV6tmYwMC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:vV6vV6tmYwMC",
+    "summary": {
+      "en": "Artists helped design tasks that test whether image models can turn a creative brief into a storyboard or a scientific illustration.",
+      "zh": "研究团队与专业创作者一起设计任务，检验模型能否根据创作要求画出分镜或科学插图。"
+    }
   },
   {
     "year": 2026,
     "title": "Qwen-Image-2.0-RL Technical Report",
     "authors": "Y Xu, K Gao, Y Chen, Y Chen, Z Tang, Z Liu, Z Zhou, D Li, H Meng, K Cao, …",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2606.27608"
+    "url": "https://arxiv.org/abs/2606.27608",
+    "summary": {
+      "en": "Separate models learn to generate and edit images from human feedback, then pass both skills to a single model through distillation.",
+      "zh": "生成和编辑模型分别从人类反馈中学习，再通过蒸馏把两项能力合并到一个模型中。"
+    }
   },
   {
     "year": 2026,
     "title": "Qwen-robotworld technical report: Unifying embodied world modeling through language-conditioned video generation",
     "authors": "J Zhang, X Chen, A Chen, C Lv, D Li, G Zhou, H Yin, H Yuan, H Li, J Li, …",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2606.17030"
+    "url": "https://arxiv.org/abs/2606.17030",
+    "summary": {
+      "en": "Given a scene and an instruction, the model predicts what a robot would see as it carries out the action.",
+      "zh": "给定当前画面和一条指令，模型用视频预测机器人执行动作时将看到的场景。"
+    }
   },
   {
     "year": 2026,
     "title": "Qwen-Image-Agent: Bridging the Context Gap in Real-World Image Generation",
     "authors": "Z Zhang, J Li, J Zhang, K Gao, K Yan, L Jiang, N Tang, S Yin, T Wu, …",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2606.26907"
+    "url": "https://arxiv.org/abs/2606.26907",
+    "summary": {
+      "en": "Before drawing, the agent identifies missing details in a request and fills them in using search, memory, and feedback.",
+      "zh": "智能体先判断绘图请求中缺少哪些信息，再通过搜索、记忆和反馈补齐细节。"
+    }
   },
   {
     "year": 2026,
     "title": "Qwen-Image-VAE-2.0 Technical Report",
     "authors": "Z Zhang, D Li, K Cao, Y Wu, C Wu, Y Wu, L Peng, H Meng, J Li, J Zhang, …",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2605.13565"
+    "url": "https://arxiv.org/abs/2605.13565",
+    "summary": {
+      "en": "An autoencoder compresses images for diffusion models while preserving fine details such as small printed text.",
+      "zh": "图像自编码器在大幅压缩图像的同时，尽量保留小字号文字等细节，供扩散模型使用。"
+    }
   },
   {
     "year": 2026,
     "title": "Qwen-Image-PE: Learning Visual Design for Text-to-Image Prompt Enhancement",
     "authors": "Z Zhang, Y Zhang, S Yin, Y Shu, Z Liu, B Zhao, C Zhu, D Zhou, J Li, …",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2610.33472"
+    "url": "https://arxiv.org/abs/2610.33472",
+    "summary": {
+      "en": "The model turns a short prompt into a design brief by learning how composition, lighting, and layout shape an image.",
+      "zh": "模型学习构图、光照和版式设计，把简短的绘图提示扩展成具体的设计方案。"
+    }
   },
   {
     "year": 2026,
     "title": "Qwen-Image-Flash: Beyond Objective Design",
     "authors": "T Wu, K Yan, Z Zhou, L Jiang, J Li, J Zhang, K Gao, N Tang, S Yin, X Chen, …",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2606.03746"
+    "url": "https://arxiv.org/abs/2606.03746",
+    "summary": {
+      "en": "The study tests how data selection, teacher guidance, and task balance affect models that generate or edit images in a few steps.",
+      "zh": "研究比较训练数据、教师模型的引导方式和任务配比对少步图像生成与编辑的影响。"
+    }
   },
   {
     "year": 2026,
     "title": "Qwen-Image-Layered 1.5: Unified Image Generation and Editing with Native Transparency Awareness",
     "authors": "S Yin, Z Zhang, Y Xu, K Gao, Z Wang, L Jiang, N Tang, T Wu, X Chen, …",
     "venue": "EMNLP",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:HoB7MX3m0LUC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:HoB7MX3m0LUC",
+    "summary": {
+      "en": "By learning color and opacity together, one model can generate transparent images and edit them directly.",
+      "zh": "模型同时学习颜色与透明度，既能生成透明背景的图像，也能直接编辑它们。"
+    }
   },
   {
     "year": 2026,
     "title": "Qwen-Image-HD: Autoregressive Diffusion for High Definition Image Generation",
     "authors": "Z Liu, Z Zhang, S Yin, Z Zhou, D Zhou, C Zhu, L Jiang, N Tang, B Zhao, …",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2611.32736"
+    "url": "https://arxiv.org/abs/2611.32736",
+    "summary": {
+      "en": "The model builds a high-resolution image tile by tile, using nearby details and a thumbnail of the whole scene to keep it coherent.",
+      "zh": "模型逐块生成高清图像，结合相邻图块的细节与全局缩略图，让各部分自然衔接。"
+    }
   },
   {
     "year": 2025,
     "title": "Qwen3-Omni Technical Report",
     "authors": "J Xu, Z Guo, H Hu, Y Chu, X Wang, J He, Y Wang, X Shi, T He, X Zhu, …",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2509.17765"
+    "url": "https://arxiv.org/abs/2509.17765",
+    "summary": {
+      "en": "A Thinker interprets text, images, audio, and video while a Talker streams the response as speech.",
+      "zh": "模型由 Thinker 理解文本、图像、音频和视频，再由 Talker 实时合成语音回答。"
+    }
   },
   {
     "year": 2025,
@@ -111,35 +182,55 @@
     "authors": "C Wu, J Li, J Zhou, J Lin, K Gao, K Yan, S Yin, S Bai, X Xu, Y Chen, …",
     "venue": "arXiv",
     "url": "https://arxiv.org/abs/2508.02324",
-    "featured": true
+    "featured": true,
+    "summary": {
+      "en": "A training curriculum that progresses from simple lettering to whole paragraphs teaches the model to draw text inside images.",
+      "zh": "模型从简单字符逐步学到整段文字，最终能在图像中直接绘制中英文文本。"
+    }
   },
   {
     "year": 2025,
     "title": "Step-Video-T2V Technical Report: The Practice, Challenges, and Future of Video Foundation Model",
     "authors": "G Ma, H Huang, K Yan, L Chen, N Duan, S Yin, C Wan, R Ming, X Song, …",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2502.10248"
+    "url": "https://arxiv.org/abs/2502.10248",
+    "summary": {
+      "en": "The model compresses video in space and time to generate up to 204 frames from a Chinese or English prompt.",
+      "zh": "模型利用时空压缩技术，根据中文或英文提示生成最长 204 帧的视频。"
+    }
   },
   {
     "year": 2025,
     "title": "Taming teacher forcing for masked autoregressive video generation",
     "authors": "D Zhou, Q Sun, Y Peng, K Yan, R Dong, D Wang, Z Ge, N Duan, X Zhang",
     "venue": "CVPR",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:k_IJM867U9cC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:k_IJM867U9cC",
+    "summary": {
+      "en": "MAGI learns to predict the next frame by filling in its missing patches while seeing the preceding frames in full.",
+      "zh": "MAGI 在训练时看到完整的历史帧，通过补全下一帧中被遮挡的图块来学习视频生成。"
+    }
   },
   {
     "year": 2025,
     "title": "Galaxy walker: Geometry-aware vlms for galaxy-scale understanding",
     "authors": "T Chen, X Fu, Y Gao, H Qian, Y Wei, K Yan, H Zhou, J Li",
     "venue": "CVPR",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:blknAaTinKkC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:blknAaTinKkC",
+    "summary": {
+      "en": "Encoding different spatial geometries helps a vision-language model classify galaxy shapes and estimate their physical properties.",
+      "zh": "模型把不同空间的几何信息融入视觉语言表征，用来识别星系形态并估计其物理属性。"
+    }
   },
   {
     "year": 2025,
     "title": "Resolving Ambiguity in Gaze-Facilitated Visual Assistant Interaction Paradigm",
     "authors": "Z Wang, B Chen, K Yan, H Piao, H Xue, FD Salim, Y Shi, Y Wang",
     "venue": "arXiv",
-    "url": "https://arxiv.org/abs/2509.21980"
+    "url": "https://arxiv.org/abs/2509.21980",
+    "summary": {
+      "en": "GLARIFY tracks how a person’s gaze shifts over time to infer what words like “that” refer to in a spoken question.",
+      "zh": "GLARIFY 追踪视线随时间的变化，判断口头提问中的“那个”指向哪个物体。"
+    }
   },
   {
     "year": 2024,
@@ -147,14 +238,22 @@
     "authors": "K Yan, Z Wang, L Ji, Y Wang, N Duan, S Ma",
     "venue": "NeurIPS",
     "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/03738e5f26967582eeb3b57eef82f1f0-Abstract-Conference.html",
-    "featured": true
+    "featured": true,
+    "summary": {
+      "en": "Gaze signals guide a vision-language model toward the object a person is asking about in a crowded scene.",
+      "zh": "模型根据提问者的视线，在复杂场景的多个物体中找到对方关注的目标。"
+    }
   },
   {
     "year": 2024,
     "title": "G-VOILA: gaze-facilitated information querying in daily scenarios",
     "authors": "Z Wang, Y Shi, Y Wang, Y Yao, K Yan, Y Wang, L Ji, X Xu, C Yu",
     "venue": "IMWUT",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:isC4tDSrTZIC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:isC4tDSrTZIC",
+    "summary": {
+      "en": "The study explores how people can ask about everyday objects by looking at them and speaking naturally.",
+      "zh": "研究探索如何结合视线、眼前的画面与语音，让人们看着身边的物体就能自然提问。"
+    }
   },
   {
     "year": 2024,
@@ -162,69 +261,109 @@
     "authors": "K Yan, L Ji, C Wu, J Liang, M Zhou, N Duan, S Ma",
     "venue": "AAAI",
     "url": "https://ir.pku.edu.cn/handle/20.500.11897/717091",
-    "featured": true
+    "featured": true,
+    "summary": {
+      "en": "HORIZON accounts for the curvature of a sphere to generate seamless 360° panoramas from text or images.",
+      "zh": "HORIZON 在生成时考虑球面曲率，让文字或图像引导生成的 360° 全景图首尾自然衔接。"
+    }
   },
   {
     "year": 2023,
     "title": "CONE: An Efficient COarse-to-fiNE Alignment Framework for Long Video Temporal Grounding",
     "authors": "Z Hou, W Zhong, L Ji, D Gao, K Yan, WK Chan, CW Ngo, Z Shou, N Duan",
     "venue": "ACL",
-    "url": "https://aclanthology.org/2023.acl-long.445/"
+    "url": "https://aclanthology.org/2023.acl-long.445/",
+    "summary": {
+      "en": "CONE narrows a long video to a few promising windows, then locates the exact moment described by a sentence.",
+      "zh": "CONE 先从长视频中筛选出相关片段，再精确定位一句话所描述的时刻。"
+    }
   },
   {
     "year": 2023,
     "title": "GroundNLQ@ Ego4D Natural Language Queries Challenge 2023",
     "authors": "Z Hou, L Ji, D Gao, W Zhong, K Yan, C Li, WK Chan, CW Ngo, N Duan, …",
     "venue": "Ego4D Challenge · CVPR",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:e5wmG9Sq2KIC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:e5wmG9Sq2KIC",
+    "summary": {
+      "en": "GroundNLQ searches first-person video at multiple time scales to find events that may last seconds or minutes.",
+      "zh": "GroundNLQ 在多个时间尺度上检索第一视角视频，定位持续几秒或几分钟的事件。"
+    }
   },
   {
     "year": 2023,
     "title": "KU-DMIS-MSRA at RadSum23: Pre-trained Vision-Language Model for Radiology Report Summarization",
     "authors": "G Kim, H Kim, L Ji, S Bae, C Kim, M Sung, H Kim, K Yan, E Chang, J Kang",
     "venue": "BioNLP · ACL",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:_Qo2XoVZTnwC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:_Qo2XoVZTnwC",
+    "summary": {
+      "en": "CheXOFA learns from chest X-ray tasks to summarize the findings in radiology reports.",
+      "zh": "CheXOFA 通过多种胸部 X 光任务学习医学知识，再从放射学报告中提炼关键发现。"
+    }
   },
   {
     "year": 2023,
     "title": "Expanding the Horizons: Exploring Further Steps in Open-Vocabulary Segmentation",
     "authors": "X Wang, L Ji, K Yan, Y Sun, R Song",
     "venue": "PRCV",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:4JMBOYKVnBMC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:4JMBOYKVnBMC",
+    "summary": {
+      "en": "The study examines how segmentation, data, reasoning, and recognition each contribute to errors on unfamiliar object categories.",
+      "zh": "研究从区域分割、训练数据、推理和识别四个方面分析模型为何难以分割陌生类别的物体。"
+    }
   },
   {
     "year": 2022,
     "title": "Learning temporal video procedure segmentation from an automatically collected large dataset",
     "authors": "L Ji, C Wu, D Zhou, K Yan, E Cui, X Chen, N Duan",
     "venue": "WACV",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:u-x6o8ySG0sC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:u-x6o8ySG0sC",
+    "summary": {
+      "en": "A dataset of 63,000 instructional videos helps models learn where one step ends and the next begins.",
+      "zh": "研究团队收集了 6.3 万段教学视频，让模型学习识别相邻操作步骤的分界点。"
+    }
   },
   {
     "year": 2022,
     "title": "An efficient coarse-to-fine alignment framework@ ego4d natural language queries challenge 2022",
     "authors": "Z Hou, W Zhong, L Ji, D Gao, K Yan, WK Chan, CW Ngo, Z Shou, N Duan",
     "venue": "Ego4D Workshop · ECCV",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:R3hNpaxXUhUC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:R3hNpaxXUhUC",
+    "summary": {
+      "en": "The system ranks clips from a wearable camera by how closely each one matches a natural language query.",
+      "zh": "系统根据第一视角视频片段与自然语言问题的匹配程度，找出最有可能包含答案的片段。"
+    }
   },
   {
     "year": 2022,
     "title": "Trace Controlled Text to Image Generation",
     "authors": "K Yan, L Ji, C Wu, J Bao, M Zhou, N Duan, S Ma",
     "venue": "ECCV",
-    "url": "https://doi.org/10.1007/978-3-031-20059-5_4"
+    "url": "https://doi.org/10.1007/978-3-031-20059-5_4",
+    "summary": {
+      "en": "A mouse trace tells the image generator where to place the objects named in a prompt.",
+      "zh": "用户用鼠标画出轨迹，就能指定文字提示中的物体应当出现在画面的什么位置。"
+    }
   },
   {
     "year": 2021,
     "title": "Control Image Captioning Spatially and Temporally",
     "authors": "K Yan, L Ji, H Luo, M Zhou, N Duan, S Ma",
     "venue": "ACL",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:u5HHmVD_uO8C"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:u5HHmVD_uO8C",
+    "summary": {
+      "en": "Tracing a path across an image controls which objects the model describes and in what order.",
+      "zh": "用户在图像上划出一条轨迹，就能控制模型描述哪些物体，以及先说什么、后说什么。"
+    }
   },
   {
     "year": 2018,
     "title": "Music generation with local connected convolutional neural network",
     "authors": "Z Ouyang, Y Yin, K Yan, J Wu, X Hu, S Xia",
     "venue": "Google Scholar",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:RHpTSmoSYBkC"
+    "url": "https://scholar.google.com/citations?view_op=view_citation&user=iq9o95wAAAAJ&citation_for_view=iq9o95wAAAAJ:RHpTSmoSYBkC",
+    "summary": {
+      "en": "Using different convolution filters at different points in time helps the network learn patterns in polyphonic music.",
+      "zh": "网络在不同时间位置使用不同的卷积核，学习多声部音乐中的时序规律。"
+    }
   }
 ]

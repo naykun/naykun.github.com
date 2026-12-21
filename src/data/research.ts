@@ -22,7 +22,7 @@ export const papers = [...unique.entries()].map(([id, entry]) => {
   return {
     title: edit?.title ?? entry.title,
     year: edit?.year ?? entry.year,
-    authors: edit?.authors ?? entry.authors,
+    summary: edit?.summary,
     venue: edit?.venue ?? (arxiv ? 'arXiv' : entry.source?.split(',')[0] || 'Google Scholar'),
     url: edit?.url ?? (arxiv ? 'https://arxiv.org/abs/' + arxiv : details),
     citations: entry.citations,

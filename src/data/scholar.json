@@ -294,6 +294,14 @@
       "cites": "4213980949670562183"
     },
     {
+      "id": "ZHo1McVdvXMC",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "authors": "Z Zhang, Y Zhang, S Yin, K Yan, X Xu, D Liu, B Zheng, C Wu",
+      "source": "arXiv preprint arXiv:2612.15631, 2026",
+      "year": 2026,
+      "citations": 0
+    },
+    {
       "id": "g5m5HwL7SMYC",
       "title": "Qwen-Image-HD: Autoregressive Diffusion for High Definition Image Generation",
       "authors": "Z Liu, Z Zhang, S Yin, Z Zhou, D Zhou, C Zhu, L Jiang, N Tang, B Zhao, ...",
