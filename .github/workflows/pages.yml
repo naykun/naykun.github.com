@@ -1,0 +1,49 @@
+name: Deploy personal homepage
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0,12 * * *'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Refresh public pins and star counts
+        run: npm run sync:github
+        env:
+          PINS_GITHUB_TOKEN: ${{ github.token }}
+      - name: Restore the last complete Scholar profile
+        uses: actions/cache@v4
+        with:
+          path: src/data/scholar.json
+          key: scholar-iq9o95wAAAAJ-v1-${{ github.run_id }}
+          restore-keys: scholar-iq9o95wAAAAJ-v1-
+      - name: Refresh publications and citation counts
+        run: npm run sync:scholar -- --offline-ok
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

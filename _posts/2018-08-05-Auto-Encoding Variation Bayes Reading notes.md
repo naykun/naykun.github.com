@@ -1,5 +1,6 @@
 ---
 layout: post
+listed: false
 title: 'Auto-Encoding Variational Bayes Reading Notes'
 date: 2018-08-05
 author: naykun

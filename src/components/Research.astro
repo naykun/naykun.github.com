@@ -1,0 +1,43 @@
+---
+import Flight from '../components/Flight.astro';
+import T from './T.astro';
+import { papers, scholar } from '../data/research';
+const years = [...new Set(papers.map(p => p.year))];
+---
+<section class="home-section research" id="research">
+  <div class="page-heading"><Flight shape="research"/>
+    <h1><T en="Research" zh="学术成果"/></h1>
+    <div class="stats">
+      <span><b>{scholar.citations.toLocaleString('en-US')}</b> <T en="citations" zh="次引用"/></span>
+      <span>h-index <b>{scholar.hIndex}</b></span>
+      <span>i10-index <b>{scholar.i10Index}</b></span>
+      <small><a href={scholar.url}>Google Scholar</a> · {scholar.updated}</small>
+    </div>
+    <nav class="years">{years.map(y=><a href={'#y'+y}>{y ?? '—'}</a>)}</nav>
+  </div>
+  {years.map(year=><div id={'y'+year} class="year">
+    {papers.filter(p=>p.year===year).map((p,i)=><article class="row">
+      <time class:list={{repeated:i>0}}>{year ?? '—'}</time>
+      <div lang="en">
+        <h3><a href={p.url}>{p.title}</a></h3>
+        <p class="authors">{p.authors.split(', ').map((author,j)=><>{j>0&&', '}{author==='K Yan'?<strong>{scholar.name}</strong>:author}</>)}</p>
+      </div>
+      <span class="venue">
+        {p.venue}
+        {p.citations > 0 && <a href={p.citedBy} class="cited-by">
+          <T en={'Cited by ' + p.citations.toLocaleString('en-US')} zh={'引用 ' + p.citations.toLocaleString('en-US') + ' 次'}/>
+        </a>}
+      </span>
+    </article>)}
+  </div>)}
+</section>
+<style>
+  .year .row {grid-template-columns:70px minmax(0,1fr) 132px}
+  .year .venue {overflow-wrap:anywhere}
+  .cited-by {display:block;color:var(--muted);margin-top:5px;font:.81rem/1.5 var(--sans);font-variant-numeric:tabular-nums}
+  .cited-by:hover {color:var(--accent)}
+  @media(max-width:800px) {
+    .year .row {grid-template-columns:auto minmax(0,1fr)}
+    .cited-by {display:inline-block;margin:0 0 0 12px}
+  }
+</style>

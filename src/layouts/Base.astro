@@ -1,0 +1,87 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import { site } from '../data/site';
+import T from '../components/T.astro';
+import '../styles/theme.css';
+import 'katex/dist/katex.min.css';
+const {title=site.title,zhTitle=title,description=site.description}=Astro.props;
+const links=[['/','Home','主页'],['/publications.html','Research','研究'],['/blog.html','Notes','笔记']];
+const hasFlight=Astro.props.flight === true;
+const current=Astro.url.pathname.startsWith('/publications')?'/publications.html':
+  hasFlight&&!Astro.url.pathname.startsWith('/blog')?'/':'/blog.html';
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width"/>
+{hasFlight && <ClientRouter fallback="swap"/>}
+<title>{title}</title><meta name="description" content={description}/>
+<link rel="canonical" href={new URL(Astro.url.pathname,Astro.site)}/>
+<meta property="og:title" content={title} data-zh-title={zhTitle}/><meta property="og:description" content={description}/>
+<link rel="icon" href="/assets/img/profile.jpg"/>
+<script is:inline>
+  (()=>{
+  const root=document.documentElement;
+  function preference(key,value){
+    try { if(value) localStorage.setItem(key,value); else return localStorage.getItem(key) } catch {}
+  }
+  function render(lang,theme){
+    root.lang=lang==='zh-CN'?'zh-CN':'en';
+    root.dataset.theme=theme==='light'?'light':'dark';
+    const pageTitle=document.querySelector('meta[property="og:title"]');
+    document.title=root.lang==='en'?pageTitle.content:pageTitle.dataset.zhTitle;
+    document.querySelectorAll('[data-language]').forEach(b=>b.setAttribute('aria-pressed',String(root.lang===b.dataset.language)));
+  }
+  render(preference('language'),preference('theme'));
+  function bind(){
+    render(root.lang,root.dataset.theme);
+    document.querySelectorAll('[data-language]').forEach(b=>b.onclick=()=>{
+      render(b.dataset.language,root.dataset.theme);preference('language',root.lang);
+    });
+    document.querySelector('#mode').onclick=()=>{
+      render(root.lang,root.dataset.theme==='dark'?'light':'dark');preference('theme',root.dataset.theme);
+    };
+  }
+  document.addEventListener('DOMContentLoaded',bind);
+  document.addEventListener('astro:before-swap',({newDocument,viewTransition})=>{
+    // Keep the live canvas interactive instead of crossfading two snapshots.
+    viewTransition.ready.catch(error=>{
+      if (error.name !== 'AbortError') console.error(error);
+    });
+    viewTransition.skipTransition();
+    newDocument.documentElement.lang=root.lang;
+    newDocument.documentElement.dataset.theme=root.dataset.theme;
+  });
+  document.addEventListener('astro:after-swap',()=>{
+    bind();
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelector('main').animate([{opacity:0},{opacity:1}],{
+        duration:820,easing:'cubic-bezier(.34,0,.25,1)'
+      });
+    }
+  });
+  })();
+</script>
+</head>
+<body>
+{hasFlight && <canvas id="sky" transition:persist="sky" aria-hidden="true"></canvas>}
+<script>
+  import { startFlight } from '../lib/flight';
+  const canvas = document.querySelector<HTMLCanvasElement>('#sky');
+  if (canvas) startFlight(canvas);
+</script>
+<a class="skip" href="#main"><T en="Skip to content" zh="跳至正文"/></a>
+<header class="shell mast">
+  <a href="/" class="brand"><img src="/assets/img/profile.jpg" width="30" height="30" alt=""/>{site.name}</a>
+  <nav>{links.map(([url,en,zh])=><a href={url} aria-current={current===url?'page':undefined}><T {en} {zh}/></a>)}</nav>
+  <div class="controls"><button data-language="en" lang="en">EN</button><span aria-hidden="true">/</span><button data-language="zh-CN" lang="zh-CN">中文</button>
+  <button id="mode">
+    <span class="sr"><T en="Toggle light and dark theme" zh="切换深浅主题"/></span>
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+    <g class="sun"><circle cx="12" cy="12" r="4"/>{Array.from({length:8},(_,i)=><path transform={'rotate('+i*45+' 12 12)'} d="M12 1v3"/>)}</g>
+    <path class="moon" d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></svg>
+  </button></div>
+</header>
+<main id="main" class="shell"><slot/></main>
+<footer class="shell"><span>© {new Date().getFullYear()} Kun Yan</span><a href="https://github.com/naykun/naykun.github.com"><T en="Source" zh="源码"/></a><a href="#top"><T en="Back to top" zh="回到顶部"/></a></footer>
+</body></html>

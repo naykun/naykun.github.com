@@ -1,0 +1,313 @@
+{
+  "profile": "iq9o95wAAAAJ",
+  "updated": "2026-12-21",
+  "citations": 4773,
+  "hIndex": 17,
+  "i10Index": 20,
+  "papers": [
+    {
+      "id": "RGFaLdJalmkC",
+      "title": "Qwen3-omni technical report",
+      "authors": "J Xu, Z Guo, H Hu, Y Chu, X Wang, J He, Y Wang, X Shi, T He, X Zhu, ...",
+      "source": "arXiv preprint arXiv:2509.17765, 2025",
+      "year": 2025,
+      "citations": 1913,
+      "cites": "10361331318778712583"
+    },
+    {
+      "id": "hMod-77fHWUC",
+      "title": "Qwen-image technical report",
+      "authors": "C Wu, J Li, J Zhou, J Lin, K Gao, K Yan, S Yin, S Bai, X Xu, Y Chen, ...",
+      "source": "arXiv preprint arXiv:2508.02324, 2025",
+      "year": 2025,
+      "citations": 1489,
+      "cites": "5005422355899438302"
+    },
+    {
+      "id": "NaGl4SEjCO4C",
+      "title": "Qwen3. 5-omni technical report",
+      "authors": "Q Team",
+      "source": "arXiv preprint arXiv:2604.15804, 2026",
+      "year": 2026,
+      "citations": 498,
+      "cites": "7647657148097910227"
+    },
+    {
+      "id": "M3NEmzRMIkIC",
+      "title": "Step-video-t2v technical report: The practice, challenges, and future of video foundation model",
+      "authors": "G Ma, H Huang, K Yan, L Chen, N Duan, S Yin, C Wan, R Ming, X Song, ...",
+      "source": "arXiv preprint arXiv:2502.10248, 2025",
+      "year": 2025,
+      "citations": 182,
+      "cites": "15589400647031566681"
+    },
+    {
+      "id": "70eg2SAEIzsC",
+      "title": "Qwen-robotmanip technical report: Alignment unlocks scale for robotic manipulation foundation models",
+      "authors": "H Yuan, Z Liang, A Chen, Y Wang, H Li, P Lin, Y Huang, Z Lei, T Zhang, ...",
+      "source": "arXiv preprint arXiv:2606.17846, 2026",
+      "year": 2026,
+      "citations": 99,
+      "cites": "16715434904360126909"
+    },
+    {
+      "id": "j3f4tGmQtD8C",
+      "title": "Voila-A: Aligning Vision-Language Models with User's Gaze Attention",
+      "authors": "K Yan, L Ji, Z Wang, Y Wang, N Duan, S Ma",
+      "source": "NeurIPS 2024, 2023",
+      "year": 2023,
+      "citations": 59,
+      "cites": "3401904116451046861"
+    },
+    {
+      "id": "mB3voiENLucC",
+      "title": "Cone: An efficient coarse-to-fine alignment framework for long video temporal grounding",
+      "authors": "Z Hou, W Zhong, L Ji, D Gao, K Yan, WK Chan, CW Ngo, Z Shou, N Duan",
+      "source": "Proceedings of the 61st Annual Meeting of the Association for Computational …, 2022",
+      "year": 2022,
+      "citations": 59,
+      "cites": "14093404024081169978"
+    },
+    {
+      "id": "RYcK_YlVTxYC",
+      "title": "Qwen-image-2.0 technical report",
+      "authors": "B Zhao, C Wu, D Li, H Meng, J Li, J Zhang, J Zhou, J Lin, K Gao, K Cao, ...",
+      "source": "arXiv preprint arXiv:2605.10730, 2026",
+      "year": 2026,
+      "citations": 57,
+      "cites": "17035101266718748074"
+    },
+    {
+      "id": "O3NaXMp0MMsC",
+      "title": "Qwen-image-layered: Towards inherent editability via layer decomposition",
+      "authors": "S Yin, Z Zhang, Z Tang, K Gao, X Xu, K Yan, J Li, Y Chen, Y Chen, ...",
+      "source": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2026",
+      "year": 2026,
+      "citations": 47,
+      "cites": "10823432101157187014"
+    },
+    {
+      "id": "isC4tDSrTZIC",
+      "title": "G-VOILA: gaze-facilitated information querying in daily scenarios",
+      "authors": "Z Wang, Y Shi, Y Wang, Y Yao, K Yan, Y Wang, L Ji, X Xu, C Yu",
+      "source": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous …, 2024",
+      "year": 2024,
+      "citations": 45,
+      "cites": "93586018200188106"
+    },
+    {
+      "id": "u5HHmVD_uO8C",
+      "title": "Control Image Captioning Spatially and Temporally",
+      "authors": "K Yan, L Ji, H Luo, M Zhou, N Duan, S Ma",
+      "source": "Proceedings of the 59th Annual Meeting of the Association for Computational …, 2021",
+      "year": 2021,
+      "citations": 42,
+      "cites": "12111425469230929589"
+    },
+    {
+      "id": "k_IJM867U9cC",
+      "title": "Taming teacher forcing for masked autoregressive video generation",
+      "authors": "D Zhou, Q Sun, Y Peng, K Yan, R Dong, D Wang, Z Ge, N Duan, X Zhang",
+      "source": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR …, 2025",
+      "year": 2025,
+      "citations": 40,
+      "cites": "12625867229934744208"
+    },
+    {
+      "id": "e5wmG9Sq2KIC",
+      "title": "GroundNLQ@ Ego4D Natural Language Queries Challenge 2023",
+      "authors": "Z Hou, L Ji, D Gao, W Zhong, K Yan, C Li, WK Chan, CW Ngo, N Duan, ...",
+      "source": "Ego4D Natural Language Queries Challenge in CVPR 2023, 2023",
+      "year": 2023,
+      "citations": 35,
+      "cites": "14807211938580507540"
+    },
+    {
+      "id": "maZDTaKrznsC",
+      "title": "Dynamic Sparsity in Large-Scale Video DiT Training",
+      "authors": "X Tan, Y Chen, Y Jiang, X Chen, K Yan, N Duan, Y Zhu, D Jiang, H Xu",
+      "source": "Proceedings of the 31st ACM International Conference on Architectural …, 2026",
+      "year": 2026,
+      "citations": 33,
+      "cites": "10741187109209700281"
+    },
+    {
+      "id": "vV6vV6tmYwMC",
+      "title": "Qwen-image-bench: From generation to creation in text-to-image evaluation",
+      "authors": "N Li, G Hu, W Qiao, Y Ba, Q Hong, S Shen, J Wang, F Zhou, J Kang, ...",
+      "source": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language …, 2026",
+      "year": 2026,
+      "citations": 28,
+      "cites": "6132949429216476547"
+    },
+    {
+      "id": "BqipwSGYUEgC",
+      "title": "Step-video-t2v technical report: The practice, challenges, and future of video foundation model, 2025",
+      "authors": "G Ma, H Huang, K Yan, L Chen, N Duan, S Yin, C Wan, R Ming, X Song, ...",
+      "source": "URL https://arxiv. org/abs/2502.10248, 0",
+      "year": null,
+      "citations": 28,
+      "cites": "4138078953567486245"
+    },
+    {
+      "id": "M05iB0D1s5AC",
+      "title": "Qwen-Image-2.0-RL Technical Report",
+      "authors": "Y Xu, K Gao, Y Chen, Y Chen, Z Tang, Z Liu, Z Zhou, D Li, H Meng, K Cao, ...",
+      "source": "arXiv preprint arXiv:2606.27608, 2026",
+      "year": 2026,
+      "citations": 18,
+      "cites": "16979592363921372890"
+    },
+    {
+      "id": "35N4QoGY0k4C",
+      "title": "Qwen-robotworld technical report: Unifying embodied world modeling through language-conditioned video generation",
+      "authors": "J Zhang, X Chen, A Chen, C Lv, D Li, G Zhou, H Yin, H Yuan, H Li, J Li, ...",
+      "source": "arXiv preprint arXiv:2606.17030, 2026",
+      "year": 2026,
+      "citations": 17,
+      "cites": "15062857069806871426"
+    },
+    {
+      "id": "u-x6o8ySG0sC",
+      "title": "Learning temporal video procedure segmentation from an automatically collected large dataset",
+      "authors": "L Ji, C Wu, D Zhou, K Yan, E Cui, X Chen, N Duan",
+      "source": "2022 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV …, 2022",
+      "year": 2022,
+      "citations": 17,
+      "cites": "10409275857146029249"
+    },
+    {
+      "id": "ldfaerwXgEUC",
+      "title": "Qwen-Image-Agent: Bridging the Context Gap in Real-World Image Generation",
+      "authors": "Z Zhang, J Li, J Zhang, K Gao, K Yan, L Jiang, N Tang, S Yin, T Wu, ...",
+      "source": "arXiv preprint arXiv:2606.26907, 2026",
+      "year": 2026,
+      "citations": 16,
+      "cites": "14791517226969095375"
+    },
+    {
+      "id": "blknAaTinKkC",
+      "title": "Galaxy walker: Geometry-aware vlms for galaxy-scale understanding",
+      "authors": "T Chen, X Fu, Y Gao, H Qian, Y Wei, K Yan, H Zhou, J Li",
+      "source": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR …, 2025",
+      "year": 2025,
+      "citations": 8,
+      "cites": "5062845463572964235"
+    },
+    {
+      "id": "R3hNpaxXUhUC",
+      "title": "An efficient coarse-to-fine alignment framework@ ego4d natural language queries challenge 2022",
+      "authors": "Z Hou, W Zhong, L Ji, D Gao, K Yan, WK Chan, CW Ngo, Z Shou, N Duan",
+      "source": "Technical report for ECCV 2022 Ego4D workshop, 2022",
+      "year": 2022,
+      "citations": 8,
+      "cites": "1210879301198477659"
+    },
+    {
+      "id": "TFP_iSt0sucC",
+      "title": "Trace Controlled Text to Image Generation",
+      "authors": "Y Kun, J Lei, W Chenfei, B Jianmin, Z Ming, D Nan, M Shuai",
+      "source": "ECCV 2022 13696, 59–75, 2022",
+      "year": 2022,
+      "citations": 7,
+      "cites": "7507623015475977586"
+    },
+    {
+      "id": "_Qo2XoVZTnwC",
+      "title": "KU-DMIS-MSRA at RadSum23: Pre-trained Vision-Language Model for Radiology Report Summarization",
+      "authors": "G Kim, H Kim, L Ji, S Bae, C Kim, M Sung, H Kim, K Yan, E Chang, J Kang",
+      "source": "BioNLP workshop @ ACL 2023, 2023",
+      "year": 2023,
+      "citations": 6,
+      "cites": "12185310378521670674"
+    },
+    {
+      "id": "HDshCWvjkbEC",
+      "title": "HORIZON: High-Resolution Semantically Controlled Panorama Synthesis",
+      "authors": "K Yan, L Ji, C Wu, J Liang, M Zhou, N Duan, S Ma",
+      "source": "AAAI 2024, 2022",
+      "year": 2022,
+      "citations": 6,
+      "cites": "15860060125940446699,346936367125472710"
+    },
+    {
+      "id": "J_g5lzvAfSwC",
+      "title": "Qwen-Image-VAE-2.0 Technical Report",
+      "authors": "Z Zhang, D Li, K Cao, Y Wu, C Wu, Y Wu, L Peng, H Meng, J Li, J Zhang, ...",
+      "source": "arXiv preprint arXiv:2605.13565, 2026",
+      "year": 2026,
+      "citations": 5,
+      "cites": "14620677111562064162"
+    },
+    {
+      "id": "SeFeTyx0c_EC",
+      "title": "Qwen-Image-2.0 Technical Report",
+      "authors": "Q Team, B Zhao, H Meng, J Li, J Zhang, T Wu, Z Cai",
+      "source": "",
+      "year": 2026,
+      "citations": 4,
+      "cites": "13680068781132143113"
+    },
+    {
+      "id": "pqnbT2bcN3wC",
+      "title": "Qwen-Image-PE: Learning Visual Design for Text-to-Image Prompt Enhancement",
+      "authors": "Z Zhang, Y Zhang, S Yin, Y Shu, Z Liu, B Zhao, C Zhu, D Zhou, J Li, ...",
+      "source": "arXiv preprint arXiv:2610.33472, 2026",
+      "year": 2026,
+      "citations": 2,
+      "cites": "3915761020687663720"
+    },
+    {
+      "id": "lSLTfruPkqcC",
+      "title": "Qwen-Image-Flash: Beyond Objective Design",
+      "authors": "T Wu, K Yan, Z Zhou, L Jiang, J Li, J Zhang, K Gao, N Tang, S Yin, X Chen, ...",
+      "source": "arXiv preprint arXiv:2606.03746, 2026",
+      "year": 2026,
+      "citations": 2,
+      "cites": "457966232897603089"
+    },
+    {
+      "id": "HoB7MX3m0LUC",
+      "title": "Qwen-Image-Layered 1.5: Unified Image Generation and Editing with Native Transparency Awareness",
+      "authors": "S Yin, Z Zhang, Y Xu, K Gao, Z Wang, L Jiang, N Tang, T Wu, X Chen, ...",
+      "source": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language …, 2026",
+      "year": 2026,
+      "citations": 1,
+      "cites": "9033448489392681875"
+    },
+    {
+      "id": "NMxIlDl6LWMC",
+      "title": "Resolving Ambiguity in Gaze-Facilitated Visual Assistant Interaction Paradigm",
+      "authors": "Z Wang, B Chen, K Yan, H Piao, H Xue, FD Salim, Y Shi, Y Wang",
+      "source": "arXiv preprint arXiv:2509.21980, 2025",
+      "year": 2025,
+      "citations": 1,
+      "cites": "2205620442101870559"
+    },
+    {
+      "id": "4JMBOYKVnBMC",
+      "title": "Expanding the Horizons: Exploring Further Steps in Open-Vocabulary Segmentation",
+      "authors": "X Wang, L Ji, K Yan, Y Sun, R Song",
+      "source": "Chinese Conference on Pattern Recognition and Computer Vision (PRCV), 407-419, 2023",
+      "year": 2023,
+      "citations": 1,
+      "cites": "4213980949670562183"
+    },
+    {
+      "id": "g5m5HwL7SMYC",
+      "title": "Qwen-Image-HD: Autoregressive Diffusion for High Definition Image Generation",
+      "authors": "Z Liu, Z Zhang, S Yin, Z Zhou, D Zhou, C Zhu, L Jiang, N Tang, B Zhao, ...",
+      "source": "arXiv preprint arXiv:2611.32736, 2026",
+      "year": 2026,
+      "citations": 0
+    },
+    {
+      "id": "RHpTSmoSYBkC",
+      "title": "Music generation with local connected convolutional neural network",
+      "authors": "Z Ouyang, Y Yin, K Yan, J Wu, X Hu, S Xia",
+      "source": "",
+      "year": 2018,
+      "citations": 0
+    }
+  ]
+}

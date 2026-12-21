@@ -1,0 +1,9 @@
+---
+import T from '../components/T.astro';
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import { getPosts } from '../lib/posts';
+const posts = getPosts();
+const tags = [...new Set(posts.flatMap(p => p.tags))];
+---
+<Base title="Topics · Kun Yan" zhTitle="标签 · Kun Yan"><div class="page-heading"><h1><T en="Topics" zh="笔记标签"/></h1></div>{tags.map(tag => <section class="home-section" id={tag}><h2>{tag}</h2><PostList posts={posts.filter(p => p.tags.includes(tag))} /></section>)}</Base>

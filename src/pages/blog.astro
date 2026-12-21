@@ -1,0 +1,12 @@
+---
+import Flight from '../components/Flight.astro';
+import Base from '../layouts/Base.astro';
+import T from '../components/T.astro';
+import PostList from '../components/PostList.astro';
+import {getPosts} from '../lib/posts';
+---
+<Base flight title="Notes · Kun Yan" zhTitle="笔记 · Kun Yan">
+  <div class="page-heading"><Flight shape="notes"/><h1><T en="Notes" zh="笔记"/></h1>
+  <a href="/tags.html"><T en="Browse by topic" zh="按标签浏览"/></a></div>
+  <PostList posts={getPosts()}/>
+</Base>

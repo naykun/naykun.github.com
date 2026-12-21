@@ -1,0 +1,35 @@
+{
+  "login": "naykun",
+  "pins": [
+    {
+      "repo": "QwenLM/Qwen-Image",
+      "stars": 8552,
+      "description": "Qwen-Image is a powerful image generation foundation model capable of complex text rendering and precise image editing."
+    },
+    {
+      "repo": "QwenLM/Qwen-Image-2.1",
+      "stars": 2383,
+      "description": "Qwen's most powerful open-source image generation model"
+    },
+    {
+      "repo": "QwenLM/Qwen-Image-Layered",
+      "stars": 2250,
+      "description": "Qwen-Image-Layered: Layered Decomposition for Inherent Editablity"
+    },
+    {
+      "repo": "QwenLM/Qwen-SVG",
+      "stars": 3666,
+      "description": ""
+    },
+    {
+      "repo": "huggingface/diffusers",
+      "stars": 35147,
+      "description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch."
+    },
+    {
+      "repo": "microsoft/samples-for-ai",
+      "stars": 601,
+      "description": "Samples for getting started with deep learning across TensorFlow, CNTK, Theano and more."
+    }
+  ]
+}

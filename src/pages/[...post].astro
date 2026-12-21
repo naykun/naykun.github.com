@@ -1,0 +1,8 @@
+---
+import T from '../components/T.astro';
+import Base from '../layouts/Base.astro';
+import { getLocalPosts } from '../lib/posts';
+export function getStaticPaths() { return getLocalPosts().map(post => ({ params: { post: post.url.slice(1, -5) }, props: { post } })); }
+const { post } = Astro.props;
+---
+<Base title={`${post.en} · Kun Yan`} zhTitle={`${post.title} · Kun Yan`}><article class="article"><header class="article-heading"><a href="/blog.html"><T en="All notes" zh="全部笔记"/></a><p class="eyebrow"><time datetime={post.date}>{post.date}</time> · {post.tags.join(' / ')}</p><h1><T en={post.en} zh={post.title}/></h1></header><div class="prose" lang="zh-CN" set:html={post.html} /></article></Base>

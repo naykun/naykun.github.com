@@ -1,0 +1,15 @@
+---
+const {shape='home'}=Astro.props;
+---
+<div class="flight" data-shape={shape} aria-hidden="true"></div>
+<style>
+  .flight {aspect-ratio:700/465;pointer-events:none}
+  .flight:not([data-shape=home]) {position:absolute;right:0;top:6px;width:228px}
+  :global(.page-heading:has(.flight)) {position:relative}
+  :global(.page-heading:has(.flight) .stats) {margin-top:48px}
+  @media(max-width:700px) {
+    .flight:not([data-shape=home]) {width:35%;top:8px}
+    :global(.page-heading:has(.flight) .stats) {margin-top:30px}
+    :global(.page-heading:has(.flight) h1) {font-size:clamp(1.85rem,7vw,2.6rem)}
+  }
+</style>

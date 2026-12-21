@@ -1,0 +1,112 @@
+---
+import T from './T.astro';
+import { industry, education } from '../data/background';
+
+interface Props { section: 'industry' | 'education' }
+const { section } = Astro.props;
+const work = section === 'industry';
+const entries = work ? industry : education;
+const heading = work
+  ? { en: 'Industry experience', zh: '工业界经历' }
+  : { en: 'Education', zh: '教育经历' };
+const month = new Intl.DateTimeFormat('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+function dateLabel(date: string) {
+  const [year, number] = date.split('-');
+  if (!number) return { en: year, zh: year + ' 年' };
+  return { en: month.format(new Date(date + '-01T00:00:00Z')), zh: year + ' 年 ' + Number(number) + ' 月' };
+}
+---
+{entries.length > 0 && (
+  <section class="home-section background" id={section}>
+    <div class="section-heading"><h2><T {...heading} /></h2></div>
+    <ol class="institutions">
+      {entries.map(({ mark, organization, positions }) => (
+        <li class="institution">
+          <h3>
+            <span class="mark" data-mark={mark} aria-hidden="true"></span>
+            <T {...organization} />
+          </h3>
+          <ol class="positions">
+            {positions.map(({ start, end, role, distinction, focus }) => (
+              <li class="position">
+                <div class="role">
+                  <T {...role} />
+                  {distinction && <span class="distinction"> · <T {...distinction} /></span>}
+                </div>
+                {start && <div class="period">
+                  {!end && !work && <span data-en>Since </span>}
+                  <time datetime={start}><T {...dateLabel(start)} /></time>
+                  {end && end !== start && <Fragment> – <time datetime={end}><T {...dateLabel(end)} /></time></Fragment>}
+                  {!end && (work ? <T en=" – Present" zh=" 至今" /> : <span data-zh>起</span>)}
+                </div>}
+                {focus && <p><T {...focus} /></p>}
+              </li>
+            ))}
+          </ol>
+        </li>
+      ))}
+    </ol>
+  </section>
+)}
+<style>
+  ol {list-style:none;padding:0;margin:0}
+  .institution {
+    display:grid;
+    grid-template-columns:31% minmax(0,1fr);
+    align-items:start;
+    column-gap:3%;
+    padding:26px 0;
+    border-top:1px solid var(--line);
+  }
+  h3 {
+    display:flex;
+    align-items:center;
+    gap:16px;
+    font-size:1.34rem;
+    line-height:1.3;
+    margin-top:-6px;
+    text-wrap:balance;
+  }
+  .mark {
+    display:block;
+    flex:0 0 38px;
+    height:38px;
+    background-color:var(--accent);
+    opacity:.88;
+    mask:center / 32px 32px no-repeat;
+  }
+  .mark[data-mark=qwen] {mask-image:url('/marks/qwen.png');mask-size:36px}
+  .mark[data-mark=stepfun] {mask-image:url('/marks/stepfun.svg');mask-mode:luminance}
+  .mark[data-mark=microsoft] {mask-image:url('/marks/microsoft.svg');mask-size:27px}
+  .mark[data-mark=momenta] {mask-image:url('/marks/momenta.png');mask-position:left center;mask-size:auto 27px}
+  .mark[data-mark=beihang] {mask-image:url('/marks/beihang.png');mask-size:contain;opacity:1}
+  .positions {display:grid;gap:20px}
+  .position {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    align-items:baseline;
+    gap:3px 18px;
+    line-height:1.5;
+  }
+  .role {color:var(--text);font-size:1rem;text-wrap:pretty}
+  .distinction {color:var(--accent);white-space:nowrap}
+  .period {font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+  .position p {grid-column:1/-1;font-size:.91rem;color:var(--muted);text-wrap:pretty}
+  @media(max-width:1030px) {
+    .institution {grid-template-columns:1fr;row-gap:13px}
+    .positions {padding-left:54px;gap:16px}
+    h3 {margin-top:0}
+  }
+  @media(max-width:700px) {
+    .institution {padding:21px 0 24px}
+    h3 {gap:12px;font-size:1.26rem}
+    .positions {padding-left:50px;gap:18px}
+    .position {grid-template-columns:1fr}
+    .period {text-align:left;grid-row:3;font-size:.8rem;margin-top:1px}
+    .role {font-size:.96rem}
+    .position p {font-size:.88rem}
+  }
+  @media(max-width:400px) {
+    .positions {padding-left:0}
+  }
+</style>

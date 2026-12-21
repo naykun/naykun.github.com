@@ -1,5 +1,6 @@
 ---
 layout: post
+listed: false
 title: '修改anaconda/conda的路径'
 date: 2020-01-16
 author: naykun

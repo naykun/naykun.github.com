@@ -1,0 +1,24 @@
+---
+import {site,scholar} from '../data/site';
+import Flight from './Flight.astro';
+import T from './T.astro';
+---
+<section class="profile">
+  <div class="landscape"><Flight/></div>
+  <div class="identity">
+    <h1>{scholar.name}</h1>
+    <div class="position">
+      <span data-en lang="en">{site.position.en} <a href={site.team.href}>{site.team.en}</a></span>
+      <span data-zh lang="zh-CN"><a href={site.team.href}>{site.team.zh}</a> · {site.position.zh}</span>
+    </div>
+    <p><T en={site.intro} zh={site.introZh}/></p>
+    <div class="social">
+      {site.links.map(link => (
+        <a href={link.href}>
+          <span aria-hidden="true" style={`mask-image:url(/marks/${link.icon}.svg)`}></span>
+          <T en={link.label} zh={link.zh || link.label}/>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

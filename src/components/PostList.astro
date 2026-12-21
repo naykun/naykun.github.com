@@ -1,0 +1,19 @@
+---
+import T from './T.astro';
+const { posts } = Astro.props;
+---
+<div>{posts.map(post => (
+  <article class="row post">
+    <time datetime={post.date}>{post.date}</time>
+    <h3>
+      <a href={post.url} target={post.external ? '_blank' : undefined} rel={post.external ? 'noopener noreferrer' : undefined}>
+        <T en={post.en} zh={post.title}/>
+        {post.external && <span aria-hidden="true">↗</span>}
+      </a>
+    </h3>
+    <span class="venue">{post.external ? <T en="Qwen Blog" zh="千问官方博客"/> : <T en="Chinese" zh="中文"/>}</span>
+  </article>
+))}</div>
+<style>
+  a [aria-hidden] {font: .9rem var(--sans);color:var(--accent);margin-left:.35em;vertical-align:.1em}
+</style>

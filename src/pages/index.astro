@@ -1,0 +1,18 @@
+---
+import T from '../components/T.astro';
+import Base from '../layouts/Base.astro';
+import Projects from '../components/Projects.astro';
+import Background from '../components/Background.astro';
+import Profile from '../components/Profile.astro';
+import PostList from '../components/PostList.astro';
+import { site, news, photos } from '../data/site';
+import { getPosts } from '../lib/posts';
+const posts = getPosts();
+---
+<Base flight zhTitle="Kun Yan · 研究与笔记"><Profile />{site.sections.map(section => <>
+  {section === 'projects' && <Projects />}
+  {(section === 'industry' || section === 'education') && <Background section={section} />}
+  {section === 'notes' && <section class="home-section" id="notes"><div class="section-heading"><div><h2><T en="Notes" zh="笔记"/></h2></div><a href="/blog.html"><T en="All notes" zh="全部笔记"/></a></div><PostList posts={posts.slice(0, 4)} /></section>}
+  {section === 'news' && news.length > 0 && <section class="home-section" id="news"><h2><T en="News" zh="近期动态"/></h2>{news.map(item => <p class="news-row"><time>{item.date}</time>{item.href ? <a href={item.href}>{item.text}</a> : <span>{item.text}</span>}</p>)}</section>}
+  {section === 'life' && photos.length > 0 && <section class="home-section" id="life"><h2><T en="Life" zh="生活片段"/></h2><div class="photo-grid">{photos.map(photo => <figure><img src={photo.src} alt={photo.alt} loading="lazy" /><figcaption>{photo.caption}</figcaption></figure>)}</div></section>}
+</> )}</Base>
