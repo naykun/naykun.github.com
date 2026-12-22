@@ -67,8 +67,26 @@ const current=Astro.url.pathname.startsWith('/publications')?'/publications.html
 {hasFlight && <canvas id="sky" transition:persist="sky" aria-hidden="true"></canvas>}
 <script>
   import { startFlight } from '../lib/flight';
+  import { watchVisitors } from '../lib/visitors';
   const canvas = document.querySelector<HTMLCanvasElement>('#sky');
-  if (canvas) startFlight(canvas);
+  const addVisitors = canvas ? startFlight(canvas) : undefined;
+  let visitors = 0;
+  function renderTotal() {
+    const label = document.querySelector<HTMLElement>('.visitors');
+    if (!label || !visitors) return;
+    const number = visitors.toLocaleString('en-US');
+    label.querySelector('[data-en]')!.textContent = number + (visitors === 1 ? ' visitor' : ' visitors');
+    label.querySelector('[data-zh]')!.textContent = number + ' 位访客';
+    label.hidden = false;
+  }
+  function update(total: number, first: boolean) {
+    if (total <= visitors) return;
+    addVisitors?.(total, visitors || (first ? total - 1 : total));
+    visitors = total;
+    renderTotal();
+  }
+  document.addEventListener('astro:after-swap', renderTotal);
+  watchVisitors(update);
 </script>
 <a class="skip" href="#main"><T en="Skip to content" zh="跳至正文"/></a>
 <header class="shell mast">
@@ -83,5 +101,16 @@ const current=Astro.url.pathname.startsWith('/publications')?'/publications.html
   </button></div>
 </header>
 <main id="main" class="shell"><slot/></main>
-<footer class="shell"><span>© {new Date().getFullYear()} Kun Yan</span><a href="https://github.com/naykun/naykun.github.com"><T en="Source" zh="源码"/></a><a href="#top"><T en="Back to top" zh="回到顶部"/></a></footer>
+<footer class="shell">
+  <span>© {new Date().getFullYear()} Kun Yan</span>
+  <span class="visitors" hidden>
+    <svg width="15" height="14" viewBox="0 0 15 14" fill="currentColor" aria-hidden="true">
+      <circle cx="2" cy="10" r="1" opacity=".6"/><circle cx="7" cy="5" r="1.5"/><circle cx="12" cy="8" r="1.2" opacity=".8"/>
+    </svg>
+    <span data-en lang="en" title="Each new browser adds three particles. Abacus counts visits using a shared site key."></span>
+    <span data-zh lang="zh-CN" title="每个新浏览器带来三颗粒子。Abacus 仅按全站共享的计数键累计。"></span>
+  </span>
+  <a href="https://github.com/naykun/naykun.github.com"><T en="Source" zh="源码"/></a>
+  <a href="#top"><T en="Back to top" zh="回到顶部"/></a>
+</footer>
 </body></html>

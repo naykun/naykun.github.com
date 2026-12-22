@@ -21,4 +21,11 @@ import T from './T.astro';
       ))}
     </div>
   </div>
+  {import.meta.env.DEV && <button data-simulate type="button">
+    <T en="+ Simulate visitor" zh="＋ 模拟访客"/>
+  </button>}
 </section>
+<style>
+  [data-simulate] {position:absolute;right:0;top:10px;color:var(--muted);font-size:.8rem;padding:6px}
+  [data-simulate]:hover {color:var(--text)}
+</style>

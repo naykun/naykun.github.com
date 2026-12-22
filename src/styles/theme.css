@@ -62,7 +62,9 @@ img {max-width:100%;height:auto}
 .stats small {margin-left:auto;color:var(--muted)}
 .years {margin-top:25px;font: .94rem var(--mono)}
 footer {margin-top:70px!important;padding:26px 0 44px;gap:24px;border-top:1px solid var(--line)}
-footer span:first-child {margin-right:auto}
+footer>span:first-child {margin-right:auto}
+.visitors:not([hidden]) {display:inline-flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+.visitors svg {color:var(--accent)}
 .article {max-width:740px;margin:auto}
 .article-heading h1 {font-size:clamp(2rem,4vw,3.1rem);line-height:1.3}
 .eyebrow {margin:28px 0 12px}
@@ -95,8 +97,11 @@ footer span:first-child {margin-right:auto}
   .section-heading a {font-size:.83rem}
   h3 {font-size:1.2rem}
   .page-heading,.article-heading {padding:36px 0 24px}
-  footer {gap:13px}
+  footer {gap:10px 13px;flex-wrap:wrap}
   footer,footer a {font-size:.82rem}
+}
+@media(max-width:510px){
+  footer .visitors {order:1;width:100%}
 }
 .brand img {width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 1px #9ccfe75c}
 .profile {position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(395px,38vw,510px)}

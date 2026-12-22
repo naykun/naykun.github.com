@@ -55,6 +55,16 @@ The homepage uses local assets in `public/marks/`. CSS masks in `src/components/
 
 Sources include [Qwen](https://qwen.ai/favicon.ico), [StepFun](https://www.stepfun.com/step_favicon.svg), [Microsoft via Simple Icons](https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/microsoft.svg), [Momenta](https://www.momenta.cn/images/Momenta_Logo.png) and [the Beihang University seal](https://www.urongda.com/images/normal/medium/beihang-university-logo-1024px.png).
 
+## Visitor particles
+
+The dev server keeps its own count in `.astro/visitors.txt`. The **+ Simulate visitor** button adds one local visit. Both the button and the local counter are excluded from the deployed site.
+
+On `https://naykun.github.io`, [Abacus](https://abacus.jasoncameron.dev/) receives a shared site key. The browser sends no visitor identifier, cookies or referrer. Like any direct network request, it exposes the connecting IP address to the service. The footer shows the estimated number of browsers. Clearing site data, changing browsers or directly calling the public endpoint can increase the total. No individual visitor history is kept by the site.
+
+The first visit reserves a local marker before incrementing the counter. A lost response may undercount a visit. Browsers without writable local storage only read the total. Visible pages check for changes every 90 seconds and keep their cached count if the service fails.
+
+Each new arrival contributes three grains. The canvas retains the most recent 512 groups, fading the oldest 96. Only the last five arrivals in a large update animate from the light. Reduced motion skips the entrance.
+
 ## Particle artwork
 
 The Home, Research and Notes routes opt into the same persistent canvas with `<Base flight>`. The `Flight.astro` component reserves the artwork's position on each page. The canvas stays behind the text and ignores pointer clicks.

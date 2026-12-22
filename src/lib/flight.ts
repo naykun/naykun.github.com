@@ -125,6 +125,8 @@ export function startFlight(canvas:HTMLCanvasElement) {
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const current=new Float32Array(count*4);
   const source=new Float32Array(current.length);
+  let visitors=0;
+  const arrivals=new Float64Array(512).fill(-Infinity);
   const groups=Array.from({length:5},()=>[] as number[]);
   tones.forEach((tone,i)=>groups[tone].push(i));
   let anchor:HTMLElement;
@@ -336,6 +338,30 @@ export function startFlight(canvas:HTMLCanvasElement) {
         ctx.fillRect(tx-d*.5,ty-d*.5,d,d);
       }
     }
+    // Each visitor follows one of the existing currents. The newest three
+    // grains drift in together, then pick up the light of their host grain.
+    const scaleNow=fieldBox.w/700;
+    ctx.fillStyle=light?'#875b2e':'#ffe3ae';
+    for(let n=0;n<min(arrivals.length,visitors);n++){
+      const id=visitors-n-1;
+      const host=(17+(id%count)*6097)%count;
+      const k=host*4;
+      const fade=smooth((arrivals.length-n)/96);
+      const age=still?10:clock-arrivals[id%arrivals.length];
+      const p=phase[host*2]+time*.23;
+      for(let g=0;g<3;g++){
+        const u=smooth((age-.24*g)/4.8);
+        const pulse=4*u*(1-u);
+        const angle=p+g*2.4+1.6*(1-u);
+        const reach=(9+g*6+37*(1-u))*scaleNow;
+        const x=mix(fieldBox.x+focusX*scaleNow,current[k],u)+reach*cos(angle);
+        const y=mix(fieldBox.y+focusY*scaleNow,current[k+1],u)+reach*sin(angle)*.72-38*scaleNow*pulse;
+        const d=max(.65,current[k+2])*(.85+.14*g)+pulse*2*scaleNow;
+        ctx.globalAlpha=fade*min(1,current[k+3]*(.76+.2*cos(angle))+.78*pulse)*smooth(u*6);
+        ctx.fillRect(x-d/2,y-d/2,d,d);
+        if(pulse>0) bloom.add((x-fieldBox.x)*worldScale,(y-fieldBox.y)*worldScale,9*pulse*ctx.globalAlpha);
+      }
+    }
     if(intensity>0){
       // On paper the reflection washes over the ink. At night it sits behind the stars.
       ctx.globalCompositeOperation=light?'source-over':'destination-over';
@@ -360,4 +386,13 @@ export function startFlight(canvas:HTMLCanvasElement) {
   resize.observe(canvas);
   observer.observe(canvas);
   retarget();
+  return (total:number,previous:number)=>{
+    // Older arrivals after a long absence have already settled into the flow.
+    // Only the latest few travel from the light, with separate start times.
+    for(let id=max(previous,total-arrivals.length);id<total;id++){
+      arrivals[id%arrivals.length]=reduced.matches||total-id>5?-Infinity:clock;
+    }
+    visitors=total;
+    wake();
+  };
 }
